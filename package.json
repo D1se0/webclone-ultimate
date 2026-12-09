@@ -36,7 +36,7 @@
     "firefox-addon"
   ],
   "dependencies": {
-    "@rrweb/record": "^2.2.2",
+    "@rrweb/record": "^2.3.1",
     "@rrweb/replay": "^2.2.2",
     "@rrweb/types": "^2.2.2",
     "fflate": "^0.8.3"
